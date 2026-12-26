@@ -1,32 +1,13 @@
-# Saly Panel
+## 📄 开源协议
 
-**Saly Panel** is a lightweight, modern, and extensible server management panel designed to simplify server administration and daily operations.
+Saly Panel is licensed under the **Apache License 2.0**.
 
-It provides a unified web interface for managing servers, projects, processes, terminals, backups, and system configurations. With a clean interface and modular architecture, Saly Panel aims to make server management easier, more efficient, and more accessible.
+本项目采用 Apache License 2.0 开源协议，允许任何个人或组织免费使用、复制、修改、分发及用于商业用途。
 
-### ✨ Features
+使用、修改或分发本项目时，请遵守 Apache License 2.0 协议的相关规定，包括保留版权声明、许可证声明及必要的 NOTICE 文件。对于修改过的文件，应明确标注修改内容。
 
-- **Dashboard** — Monitor server status and system resources.
-- **Server Management** — Manage server configurations and environments.
-- **Project Management** — Centralize application and project management.
-- **Process Management** — View and manage running processes.
-- **Web Terminal** — Access servers through an integrated terminal.
-- **Backup Management** — Manage backup tasks and files.
-- **Plugin System** — Extend functionality through modular plugins.
-- **User Management** — Manage users, roles, and permissions.
+本项目按原样提供，不提供任何明示或暗示的担保。
 
-### 🎯 Project Goals
+详细协议内容请参阅 [LICENSE](LICENSE) 文件。
 
-- Lightweight and resource-efficient.
-- Modern and intuitive user interface.
-- Modular and extensible architecture.
-- Simple deployment and self-hosted operation.
-- Centralized management of everyday server operations.
-
-### 📌 Project Status
-
-Saly Panel is under active development. Features and architecture may evolve as the project progresses.
-
-### 📄 License
-
-[GPL-3.0](LICENSE)
+**License:** [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0)
